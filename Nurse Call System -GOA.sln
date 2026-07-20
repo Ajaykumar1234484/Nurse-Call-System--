@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.7.11925.98
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Nurse Call System -GOA", "Nurse Call System -GOA\Nurse Call System -GOA.vbproj", "{4FD5E657-5DD4-4306-A272-A4BDDC830277}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "Nurse Call System Setup1", "Nurse Call System Setup1\Nurse Call System Setup1.vdproj", "{99D33F65-DB9F-4E7C-797D-8E170A8EE881}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4FD5E657-5DD4-4306-A272-A4BDDC830277}.Debug|x86.ActiveCfg = Debug|x86
+		{4FD5E657-5DD4-4306-A272-A4BDDC830277}.Debug|x86.Build.0 = Debug|x86
+		{4FD5E657-5DD4-4306-A272-A4BDDC830277}.Release|x86.ActiveCfg = Release|x86
+		{4FD5E657-5DD4-4306-A272-A4BDDC830277}.Release|x86.Build.0 = Release|x86
+		{99D33F65-DB9F-4E7C-797D-8E170A8EE881}.Debug|x86.ActiveCfg = Debug
+		{99D33F65-DB9F-4E7C-797D-8E170A8EE881}.Release|x86.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1CA65AFC-CE2B-49D8-AAE9-065DC41E2245}
+	EndGlobalSection
+EndGlobal
